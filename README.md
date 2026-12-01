@@ -213,5 +213,5 @@ The following documents contain our research:
 └──Sentiment Analysis Research.pdf
 ```
 
-Our final slides presentation can be found in the file `Final_Presentation.pdf`.
+Our final slides presentation can be found in the file `Final_Presentation.pdf`. Additionally, a description of the dependencies to run this project are detailed in `Requirements.txt`.
 
